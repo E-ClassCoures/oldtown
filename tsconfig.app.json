@@ -1,0 +1,67 @@
+{
+  "compilerOptions": {
+    "types": ["vitest/globals"],
+    "target": "ES2020",
+    "useDefineForClassFields": true,
+    "lib": ["ES2020", "DOM", "DOM.Iterable"],
+    "module": "ESNext",
+    "skipLibCheck": true,
+
+    /* Bundler mode */
+    "moduleResolution": "bundler",
+    "allowImportingTsExtensions": true,
+    "isolatedModules": true,
+    "moduleDetection": "force",
+    "noEmit": true,
+    "jsx": "react-jsx",
+
+    /* Linting */
+    "strict": false,
+    "noUnusedLocals": false,
+    "noUnusedParameters": false,
+    "noImplicitAny": false,
+    "noFallthroughCasesInSwitch": false,
+
+    "paths": {
+      "@/*": ["./src/*"]
+    }
+  },
+  "include": ["src"]
+}
+{
+    "title": "🌆 {{serverName}}",
+    "url": "{{serverBrowserUrl}}",
+    "description": "مرحباً بك في السيرفر، ابدأ رحلتك الآن وانضم إلى التجربة الواقعية.",
+    "fields": [
+        {
+            "name": "📡 الحالة",
+            "value": "```\n{{statusString}}\n```",
+            "inline": true
+        },
+        {
+            "name": "👥 اللاعبين",
+            "value": "```\n{{serverClients}} / {{serverMaxClients}}\n```",
+            "inline": true
+        },
+        {
+            "name": "🎮 أمر الدخول (F8)",
+            "value": "```\nconnect 123.123.123.123\n```"
+        },
+        {
+            "name": "⏳ إعادة التشغيل القادمة",
+            "value": "```\n{{nextScheduledRestart}}\n```",
+            "inline": true
+        },
+        {
+            "name": "⏱ مدة التشغيل",
+            "value": "```\n{{uptime}}\n```",
+            "inline": true
+        }
+    ],
+    "image": {
+        "url": "https://forum-cfx-re.akamaized.net/original/5X/e/e/c/b/eecb4664ee03d39e34fcd82a075a18c24add91ed.png"
+    },
+    "thumbnail": {
+        "url": "https://forum-cfx-re.akamaized.net/original/5X/9/b/d/7/9bd744dc2b21804e18c3bb331e8902c930624e44.png"
+    }
+}
